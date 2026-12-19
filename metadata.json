@@ -1,0 +1,8 @@
+{
+  "name": "Rise Up Filter Coffee",
+  "description": "Rise Up Coffee Shop (Rise Up Filter Coffee) on Indira Gandhi Road, Chikkamagaluru. Authentic South Indian filter coffee crafted with expertise since 1938.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
